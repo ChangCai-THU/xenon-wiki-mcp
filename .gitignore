@@ -1,0 +1,9 @@
+# 运行时产物，不入库
+wiki_index.db
+index_state.json
+.refresh.lock
+backups/
+logs/
+*.log
+__pycache__/
+venv/
